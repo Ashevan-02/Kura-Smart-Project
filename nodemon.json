@@ -1,0 +1,9 @@
+{
+  "watch": ["src", "config", "models", "controllers", "routes", "middleware", "utils"],
+  "ext": "js,json",
+  "ignore": ["node_modules", "database/*.sql"],
+  "exec": "node src/server.js",
+  "env": {
+    "NODE_ENV": "development"
+  }
+}
